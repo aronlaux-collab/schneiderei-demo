@@ -49,7 +49,7 @@ h1{font-size:clamp(3.6rem,9.6vw,8.6rem);position:relative;z-index:1}
 .job:nth-child(even) .stage{order:-1}
 .job .stage{height:min(700px,80svh)}
 .job p{font-size:1.3rem;max-width:30ch;margin:24px 0 28px}
-.price{display:inline-block;font-weight:600;border-top:2px dashed currentColor;padding-top:14px}
+.price{display:inline-block;font-weight:600;border-top:2px dashed currentColor;padding-top:14px;line-height:1.7}
 .j1{background:var(--sky)}.j2{background:var(--butter)}.j3{background:var(--mint)}.j4{background:var(--blue);color:#fff}
 
 .hours{background:var(--white);padding:clamp(72px,11vw,140px) 0}
@@ -106,12 +106,12 @@ footer{background:var(--ink);color:var(--onink);padding:30px 0;font-size:1rem}
   <canvas class="stage" data-scene="spool" aria-hidden="true"></canvas>
 </div>
 
-<!-- PREISE: "Preis auf Anfrage" durch echte Preise ersetzen, z. B. "ab CHF 00" -->
+<!-- PREISE: von der Preisliste auf kahlaf-schneiderei.ch (Stand Dezember 2026). Vor dem Start mit dem Geschäft prüfen. -->
 <div id="arbeiten">
-  <section class="job j1"><div class="wrap"><div><h2>Hose zu lang?</h2><p>Wir kürzen sie. Oder machen sie enger oder weiter, bis sie sitzt.</p><span class="price">Preis auf Anfrage</span></div><canvas class="stage" data-scene="trousers" aria-hidden="true"></canvas></div></section>
-  <section class="job j2"><div class="wrap"><div><h2>Reiss&shy;verschluss kaputt?</h2><p>Wir ersetzen ihn, zum Beispiel an Jacken und Hosen.</p><span class="price">Preis auf Anfrage</span></div><canvas class="stage" data-scene="zip" aria-hidden="true"></canvas></div></section>
-  <section class="job j3"><div class="wrap"><div><h2>Sitzt zu locker?</h2><p>Wir nähen zu weite Stücke enger, auch Sportkleider.</p><span class="price">Preis auf Anfrage</span></div><canvas class="stage" data-scene="tape" aria-hidden="true"></canvas></div></section>
-  <section class="job j4"><div class="wrap"><div><h2>Etwas anderes?</h2><p>Bringen Sie das Stück vorbei. Wir schauen es gemeinsam an.</p><span class="price">Preis auf Anfrage</span></div><canvas class="stage" data-scene="button" aria-hidden="true"></canvas></div></section>
+  <section class="job j1"><div class="wrap"><div><h2>Hose zu lang?</h2><p>Wir kürzen sie. Oder machen sie enger oder weiter, bis sie sitzt.</p><span class="price">Kürzen ab CHF 20<br>Beine enger ab CHF 25</span></div><canvas class="stage" data-scene="trousers" aria-hidden="true"></canvas></div></section>
+  <section class="job j2"><div class="wrap"><div><h2>Reiss&shy;verschluss kaputt?</h2><p>Wir ersetzen ihn, zum Beispiel an Jacken und Hosen.</p><span class="price">Neuer Reissverschluss an Hosen ab CHF 25</span></div><canvas class="stage" data-scene="zip" aria-hidden="true"></canvas></div></section>
+  <section class="job j3"><div class="wrap"><div><h2>Sitzt zu locker?</h2><p>Wir nähen zu weite Stücke enger, auch Sportkleider.</p><span class="price">Hemd oder Bluse enger ab CHF 20<br>Veston enger ab CHF 60</span></div><canvas class="stage" data-scene="tape" aria-hidden="true"></canvas></div></section>
+  <section class="job j4"><div class="wrap"><div><h2>Etwas anderes?</h2><p>Wir machen auch Massanfertigungen, Leder und Vorhänge. Bringen Sie Ihr Stück vorbei.</p><span class="price">Vorhänge ab CHF 10 pro Meter<br>Mehr Preise auf Anfrage</span></div><canvas class="stage" data-scene="button" aria-hidden="true"></canvas></div></section>
 </div>
 
 <section class="hours" id="zeiten"><div class="wrap">
@@ -124,7 +124,7 @@ footer{background:var(--ink);color:var(--onink);padding:30px 0;font-size:1rem}
 <section class="visit" id="besuch"><div class="wrap">
   <div>
     <h2>Kommen Sie vorbei</h2>
-    <address>Kirchgasse 35<br>8706 Meilen</address>
+    <address>Kirchgasse 35<br>8706 Meilen<br><a href="mailto:info@kahlaf-schneiderei.ch">info@kahlaf-schneiderei.ch</a></address>
     <div class="actions">
       <a class="btn main" href="https://www.google.com/maps/search/?api=1&query=Kahlaf%20Schneiderei%20Kirchgasse%2035%208706%20Meilen" target="_blank" rel="noopener">Route anzeigen</a>
       <a class="btn alt" href="tel:+41766813380">Anrufen</a>
@@ -137,7 +137,7 @@ footer{background:var(--ink);color:var(--onink);padding:30px 0;font-size:1rem}
   </ol>
 </div></section>
 </main>
-<footer><div class="wrap">Kahlaf Schneiderei, Kirchgasse 35, 8706 Meilen, 076 681 33 80</div></footer>
+<footer><div class="wrap">Kahlaf Schneiderei, Kirchgasse 35, 8706 Meilen, 076 681 33 80, info@kahlaf-schneiderei.ch</div></footer>
 <script>const FARBE='nacht';</script>
 
 <script>
